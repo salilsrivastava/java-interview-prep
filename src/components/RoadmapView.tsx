@@ -10,6 +10,7 @@ import {
 import { ROADMAP_WEEKS } from '../data/roadmapData';
 import { VIDEO_RESOURCES } from '../data/videoResourcesData';
 import { PrepStoreState } from '../types';
+import heroJvmArch from '../assets/images/hero_jvm_architecture_1798745104125.jpg';
 
 interface RoadmapViewProps {
   state: PrepStoreState;
@@ -131,7 +132,7 @@ export function RoadmapView({
         <div className="lg:col-span-5 relative min-h-[240px] bg-[#F1F5F9] border-t lg:border-t-0 lg:border-l border-[#E2E8F0] overflow-hidden">
           {!heroImgFailed ? (
             <img
-              src="/src/assets/images/hero_jvm_architecture_1798745104125.jpg"
+              src={heroJvmArch}
               alt="Isometric architectural illustration of modular Java microservices and layered server architecture"
               referrerPolicy="no-referrer"
               onError={() => setHeroImgFailed(true)}
